@@ -595,6 +595,13 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   height:auto;
   border:1px solid var(--line);
 }
+.director-role{
+  margin:10px 0 0;
+  font-size:13px;
+  letter-spacing:.08em;
+  line-height:1.6;
+  color:var(--muted);
+}
 .director-copy .lead{margin-top:24px;max-width:36em}
 .director-facts{
   display:grid;
