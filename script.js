@@ -11,6 +11,28 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
+  /* Back to top — injected here so index.html text manifest stays untouched */
+  var toTop = document.createElement('button');
+  toTop.type = 'button';
+  toTop.className = 'to-top';
+  toTop.setAttribute('aria-label', '맨 위로 이동');
+  toTop.innerHTML =
+    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+    'stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' +
+    '<path d="M12 19V5"/><path d="M5.5 11.5 12 5l6.5 6.5"/></svg>';
+  document.body.appendChild(toTop);
+
+  var reduceMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  var updateToTop = function () {
+    toTop.classList.toggle('is-visible', window.scrollY > 420);
+  };
+  updateToTop();
+  window.addEventListener('scroll', updateToTop, { passive: true });
+  toTop.addEventListener('click', function () {
+    var reduced = !!(reduceMotion && reduceMotion.matches);
+    window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+  });
+
   /* 18시즌 — mobile tabs */
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.season-tab'));
   var panels = Array.prototype.slice.call(document.querySelectorAll('.season'));
