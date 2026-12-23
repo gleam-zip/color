@@ -607,14 +607,6 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   color:var(--muted);
 }
 .director-copy .lead{margin-top:24px;max-width:36em}
-.director-note{
-  margin:14px 0 0;
-  max-width:36em;
-  font-size:13px;
-  line-height:1.7;
-  color:var(--muted);
-  word-break:keep-all;
-}
 .director-facts{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -637,6 +629,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   margin:3px 0 0;
   font-size:13.5px;
   color:var(--muted);
+  word-break:keep-all;
 }
 .links-row{display:flex;flex-wrap:wrap;gap:14px 28px}
 .director-copy .links-row{margin:30px 0 0}
