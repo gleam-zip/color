@@ -230,6 +230,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   width:100%;
   height:auto;
   border:1px solid var(--line);
+  border-radius:12px;
 }
 .hero-figure figcaption{
   margin-top:10px;
@@ -575,6 +576,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   width:100%;
   height:auto;
   border:1px solid var(--line);
+  border-radius:12px;
 }
 .process-figure figcaption{
   margin-top:10px;
@@ -598,6 +600,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   max-width:420px;
   height:auto;
   border:1px solid var(--line);
+  border-radius:12px;
 }
 .director-role{
   margin:10px 0 0;
@@ -773,6 +776,7 @@ section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 8px)}
   width:100%;
   height:auto;
   border:1px solid var(--line);
+  border-radius:12px;
 }
 .branch-body{min-width:0}
 .branch-eyebrow{
